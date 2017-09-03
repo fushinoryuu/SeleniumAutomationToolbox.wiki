@@ -1,4 +1,4 @@
-Make sure you have followed all the (prerequisites)[Selenium-Prerequisites.md] before you try to run the Selenium Hub.
+Make sure you have followed all the [prerequisites](Selenium-Prerequisites.md) before you try to run the Selenium Hub.
 
 On the host machine:
 
