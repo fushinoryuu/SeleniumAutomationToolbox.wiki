@@ -18,6 +18,8 @@ Download and install the following software:
 - Latest version of [GeckoDriver](https://github.com/mozilla/geckodriver/releases) and save it to `C:\Selenium`.
 - Latest version of [InternetExplorerDriver](http://www.seleniumhq.org/download/) and save it to `C:\Selenium`.
   - Go to `The Internet Explorer Driver Server` section and download either the 32 bit or 64 bit version, depending on the machine.
+- Latest version of [MySQL Installer](https://dev.mysql.com/downloads/windows/installer/).
+  - This is only required if you are planning on using the GUI portion of the project.
 
 <hr />
 
