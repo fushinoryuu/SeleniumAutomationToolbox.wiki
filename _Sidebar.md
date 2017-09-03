@@ -1,4 +1,4 @@
-## Selenium Automation Toolbox Docs
+## Documentation
 
 - **[[Selenium Automation Toolbox|Home]]**
   - **[[Release Notes|Release-Notes]]**
