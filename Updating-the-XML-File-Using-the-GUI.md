@@ -3,8 +3,8 @@
   - For the root account, you can use `root` as the password.
 - Open MySQL Workbench.
   - Open the default local instance of MySQL.
-  - Open and run the [db setup script](https://github.com/fushinoryuu/SeleniumAutomationToolbox/blob/master/db_setup.sql) included in the project.
-- Navigate to the `SeleniumAutomationToolbox` directory; install the Paket and Node dependencies **[[like shown here|Running-from-Visual-Studio]]**.
+  - Open and run the [db setup script](https://github.com/fushinoryuu/SeleniumAutomationToolbox/blob/master/resources/db_setup.sql) included in the project.
+- Navigate to the `SeleniumAutomationToolbox` directory; install the Paket and Node dependencies [[like shown here|Running-from-Visual-Studio]].
 - Navigate to the `SeleniumAutomationToolbox\src` directory and open the `AutomatedTests.sln` file.
 - Simply build the solution with `Ctrl + Shift + B` and press `F5` to run the GUI.
   - If the web application doesn't start up, make sure you set `Automation.Gui` as the startup project in Visual Studio.
