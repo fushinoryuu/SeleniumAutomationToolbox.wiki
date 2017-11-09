@@ -1,5 +1,12 @@
 This is where I will try to highlight what has changed after merging branches into master. All documentation is updated in this wiki after merging changes in, these are just quick, high level overview of what changed.
 
+## November 9, 2017 - [Nuget](https://github.com/fushinoryuu/SeleniumAutomationToolbox/pull/23)
+Since the beginning I've been using Paket for my dependency manager, mainly because its what I use at work.
+
+But since I've been looking at converting the webapp in this project to .Net Core and React, it looked like using simple Nuget was going to be much easier than trying to use Paket.
+
+I also updated the cake scripts to make sure they still restore the dependencies correctly and can still run the tests.
+
 ## October 31, 2017 - [Store test run results in db](https://github.com/fushinoryuu/SeleniumAutomationToolbox/pull/13)
 This update is for allowing the user to upload xml files that contain test case information.
 
