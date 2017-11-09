@@ -20,6 +20,7 @@ Download and install the following software:
   - Go to `The Internet Explorer Driver Server` section and download either the 32 bit or 64 bit version, depending on the machine.
 - Latest version of [MySQL Installer](https://dev.mysql.com/downloads/windows/installer/).
   - This is only required if you are planning on using the GUI portion of the project.
+  - Please see [[Installing MySQL|Installing-MySQL]] for instruction on how to set up the db for this project.
 
 <hr />
 
