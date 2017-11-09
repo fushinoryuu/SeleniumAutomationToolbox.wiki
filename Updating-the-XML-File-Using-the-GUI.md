@@ -25,6 +25,6 @@ In order to use the GUI for this project, it requires that you have MySQL instal
 7. Once you have your desired active configuration, simply press the `Generate App.config` button at the bottom.
 8. If everything works, you should see a confirmation that reads `Done! Successfully created the new App.config file.`
 
-[[/images/AddNewConfigurationButton.png|alt=success message]]
+[[/images/AppConfigSuccessMessage.png|alt=success message]]
 
 **Note:** If there is no active configuration, the App.config file generated will have empty values and the driver will run using the defaul settings. Please see [TestSettingsReader.cs](https://github.com/fushinoryuu/SeleniumAutomationToolbox/blob/master/src/Automation.Selenium/TestSettingsReader.cs) file for how default values are determined.
