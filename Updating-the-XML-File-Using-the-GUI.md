@@ -3,9 +3,8 @@ In order to use the GUI for this project, it requires that you have MySQL instal
 1. These steps assume that you already have the dependencies installed and the solution built.
    - If you need help on how to get the solution up and running, please follow the steps on the [[Running From Visual Studio|Running-from-Visual-Studio]] page.
 2. Open the solution in Visual Studio and press `F5` to start the webapp.
-3. On the home page, click on the `Test Configurations` icon
-[[https://raw.githubusercontent.com/fushinoryuu/SeleniumAutomationToolbox/master/wiki_images/TestConfigurationsHomePage.png|alt=test
- configurations home page button]]
+3. On the home page, click on the `Test Configurations` icon/button.
+[[/images/TestConfigurationsHomePage.png|alt=test configurations home page button]]
 4. You will see a table that contains all the configurations you have saved on your local db.
    - If you followed the installation instruction, you should automatically have one active configuration already saved.
    - The active configuration is highlighted in green.
